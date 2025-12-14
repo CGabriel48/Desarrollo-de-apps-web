@@ -1,0 +1,119 @@
+<!doctype html>
+    <html lang="es">
+        <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width,initial-scale=1">
+            <title>Semana 3 — Proyecto HTML5</title>
+            <link rel="stylesheet" href="styles.css">
+        </head>
+<body>
+    <header>
+        <h1>Semana 03:Etiquetas básicas, estructura de documentos</h1>
+            <nav>
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>    
+                    <li><a href="#multimedia">Multimedia</a></li>
+                    <li><a href="#datos">Datos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+    </header>
+
+    <main>
+<section id="sobre">
+    <h2>¿Qué veremos en esta práctica?</h2>
+    <p>En esta página se pretende usar etiquetas semánticas
+        <strong>como lo son la negrilla</strong> y <em>la cursiva </em>
+        También verás ejemplos prácticos de multimedia, listas, tablas y formularios.
+    </p>
+
+
+    <article>
+        <h3>Objetivo</h3>
+        <p>Al final deberías ser capaz de crear
+            una página HTML con buena estructura y estilo CSS básico.
+        </p>
+    </article>
+</section>
+
+<main>
+<section id="multimedia">
+    <h2>Multimedia</h2>
+        <figure>
+            <img src="img/imagen del repositorio.jpeg" alt="Fotografía de ejemplo" width="600px">
+        </figure>
+
+
+        <video controls width="640px">
+            <source src="video/Cuando eres la nueva (Claudias del futuro) _ enchufetv.mp4" type="video/mp4">   
+        </video>
+</section>
+
+
+<section id="datos">
+    <h2>Listas y tabla</h2>
+
+
+    <h3>Ejemplo de lista ordenada</h3>
+        <ol>
+            <li>Ejemplo 1</li>
+            <li>Ejemplo 2</li>
+            <li>Ejemplo 3</li>
+        </ol>
+
+
+    <h3>Ejemplo de lista desordenada</h3>
+        <ul>
+            <li>Ejemplo 1</li>
+            <li>Ejemplo 2</li>
+            <li>Ejemplo 3</li>
+        </u
+    <h3>Tabla de ejemplo</h3>
+        <table border="2">
+            <thead>
+                <tr>
+                    <th>Elemento</th>
+                    <th>Descripción</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Imagen</td>
+                    <td>imagen alojada en el repositorio de la materia</td>
+                </tr>
+                <tr>
+                    <td>Video</td>
+                    <td>video descargado en formato mp4</td>
+                </tr>
+                <tr>
+                    <td>Formulario</td>
+                    <td>Contacto para prueba</td>
+                </tr>
+            </tbody>
+        </table>
+</section>
+
+<section id="contacto">
+    <h2>Formulario</h2>
+    <form action="#" method="post">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+
+
+        <button type="submit">Enviar</button>
+    </form>
+
+
+    <p>Visita <a href="https://www.github.com" target="_blank" rel="noopener">GitHub</a> para crear tu repositorio público.</p>
+</section>
+</main>
+
+
+    <footer>
+        <p>&copy; 2025 — Proyecto Semana 3. Hecho con HTML5 y CSS.</p>
+    </footer>
+</body>
